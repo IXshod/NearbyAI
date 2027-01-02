@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>NearbyTN</title>
+    <meta name="description" content="Ask for any place, hobby or event near you. Live map results, official booking links, and a receipt when the venue has no website." />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23d81f26'/%3E%3Cpath d='M20 46V18l24 28V18' stroke='%23ffffff' stroke-width='6' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <aside class="sidebar" id="sidebar" aria-label="Chats">
+        <div class="side-head">
+          <span class="logo" aria-hidden="true">N</span>
+          <div class="side-brand">
+            <strong id="app-title">NearbyTN</strong>
+            <small id="app-tagline"></small>
+          </div>
+          <button type="button" class="icon only-mobile" id="sidebar-close" aria-label="Close">✕</button>
+        </div>
+
+        <button type="button" class="new-chat" id="new-chat">
+          <span class="plus" aria-hidden="true">+</span>
+          <span id="new-chat-label"></span>
+        </button>
+
+        <p class="side-label" id="chats-label"></p>
+        <nav class="chat-list" id="chat-list"></nav>
+
+        <details class="settings" id="settings">
+          <summary id="settings-label"></summary>
+          <div class="settings-body">
+            <label class="field">
+              <span id="google-key-label"></span>
+              <input id="google-key" type="password" autocomplete="off" spellcheck="false" />
+            </label>
+            <p id="google-key-hint" class="hint"></p>
+          </div>
+        </details>
+
+        <div class="side-foot">
+          <div id="lang-switch" class="lang-switch" role="group"></div>
+          <span id="model-badge" class="model-badge"></span>
+        </div>
+      </aside>
+
+      <button type="button" class="scrim hidden" id="scrim" aria-label="Close"></button>
+
+      <main class="main">
+        <header class="topbar">
+          <button type="button" class="icon only-mobile" id="sidebar-open" aria-label="Chats">☰</button>
+          <div class="area">
+            <label for="city-select" id="area-label"></label>
+            <select id="city-select"></select>
+            <button type="button" id="locate" class="ghost small"></button>
+            <span id="location-status" class="muted"></span>
+          </div>
+          <div class="top-actions">
+            <span id="mode-badge" class="mode-badge"></span>
+            <button type="button" id="map-toggle" class="ghost small"></button>
+          </div>
+        </header>
+
+        <div class="thread-wrap">
+          <div id="thread" class="thread"></div>
+
+          <section id="welcome" class="welcome">
+            <span class="welcome-logo" aria-hidden="true">N</span>
+            <h1 id="welcome-title"></h1>
+            <p id="welcome-body"></p>
+            <div id="suggestions" class="suggestions"></div>
+            <p id="welcome-live" class="welcome-live"></p>
+          </section>
+        </div>
+
+        <div class="composer-wrap">
+          <div id="banner" class="banner hidden" role="alert"></div>
+          <form id="composer" class="composer">
+            <textarea id="chat-input" rows="1" autocomplete="off"></textarea>
+            <button type="submit" id="send" class="send" aria-label="Send">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M4 12 20 4l-4 16-4.5-6L4 12Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+              </svg>
+            </button>
+          </form>
+          <p id="composer-note" class="composer-note"></p>
+        </div>
+      </main>
+
+      <aside id="map-pane" class="map-pane hidden" aria-labelledby="map-title">
+        <header class="map-head">
+          <h2 id="map-title"></h2>
+          <button type="button" class="icon" id="map-close" aria-label="Close">✕</button>
+        </header>
+        <div id="map" class="map"></div>
+        <p id="map-hint" class="muted small"></p>
+      </aside>
+    </div>
+
+    <div id="booking-modal" class="modal hidden" aria-hidden="true">
+      <form id="booking-form" class="modal-card" aria-labelledby="booking-title">
+        <header class="modal-head">
+          <h2 id="booking-title"></h2>
+          <button type="button" class="icon" id="booking-close" aria-label="Close">✕</button>
+        </header>
+        <p id="booking-target" class="meta"></p>
+        <label class="field"><span id="booking-name-label"></span><input id="booking-name" type="text" autocomplete="name" maxlength="60" required /></label>
+        <label class="field"><span id="booking-phone-label"></span><input id="booking-phone" type="tel" autocomplete="tel" maxlength="24" required /></label>
+        <label class="field"><span id="booking-people-label"></span><input id="booking-people" type="number" min="1" max="20" step="1" value="1" required /></label>
+        <label class="field"><span id="booking-note-label"></span><input id="booking-note" type="text" maxlength="200" /></label>
+        <p id="booking-error" class="booking-error hidden" role="alert"></p>
+        <button type="submit" id="booking-submit" class="btn primary wide"></button>
+        <p id="booking-legal" class="hint"></p>
+      </form>
+    </div>
+
+    <div id="receipt-modal" class="modal hidden" aria-hidden="true">
+      <div class="receipt" id="receipt" role="dialog" aria-modal="true" aria-labelledby="receipt-title">
+        <header class="receipt-head">
+          <span class="logo" aria-hidden="true">N</span>
+          <div>
+            <strong>NearbyTN</strong>
+            <span id="receipt-title"></span>
+          </div>
+        </header>
+        <div id="receipt-body"></div>
+        <footer class="receipt-actions">
+          <button type="button" class="btn ghost" id="receipt-print"></button>
+          <button type="button" class="btn primary" id="receipt-close"></button>
+        </footer>
+      </div>
+    </div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" defer></script>
+    <script src="/app.js" defer></script>
+  </body>
+</html>

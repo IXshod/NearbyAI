@@ -1,0 +1,272 @@
+[
+  {
+    "id": "evt-jazz-sbs",
+    "title": { "en": "Jazz Night", "fr": "Nuit Jazz", "ar": "ليلة الجاز" },
+    "venueId": "jazz-club-sbs",
+    "category": "music",
+    "description": {
+      "en": "Jazz and soul trio, two sets, reservation recommended.",
+      "fr": "Trio jazz et soul, deux sets, réservation conseillée.",
+      "ar": "ثلاثي جاز وسول، فقرتان، ينصح بالحجز."
+    },
+    "rating": 4.5, "reviews": 140,
+    "price": 25, "currency": "TND",
+    "schedule": { "kind": "weekly", "days": ["thu"], "start": "21:00", "end": "23:30" },
+    "tags": ["jazz", "live-music", "night"]
+  },
+  {
+    "id": "evt-marsa-parkrun",
+    "title": { "en": "Marsa Park Run 5K", "fr": "Marsa Park Run 5K", "ar": "مارسا بارك رن 5 كلم" },
+    "venueId": "marsa-run-club",
+    "category": "sport",
+    "description": {
+      "en": "Free timed 5 km run on the corniche, all levels, no registration needed.",
+      "fr": "Course chronométrée gratuite de 5 km sur la corniche, tous niveaux, sans inscription.",
+      "ar": "جري مجاني بتوقيت 5 كلم على الكورنيش، كل المستويات، دون تسجيل."
+    },
+    "rating": 4.8, "reviews": 210,
+    "price": 0, "currency": "TND",
+    "schedule": { "kind": "weekly", "days": ["sat"], "start": "07:00", "end": "08:30" },
+    "tags": ["running", "free", "outdoor", "community"]
+  },
+  {
+    "id": "evt-gammarth-sunset-run",
+    "title": { "en": "Gammarth Sunset Run", "fr": "Gammarth Sunset Run", "ar": "جري الغروب قمرت" },
+    "venueId": "gammarth-run",
+    "category": "sport",
+    "description": {
+      "en": "Coastal 6 km group run, pace groups from slow to fast, free.",
+      "fr": "Course de groupe de 6 km sur la côte, groupes de rythme, gratuit.",
+      "ar": "جري جماعي 6 كلم على الساحل، مجموعات بسرعات مختلفة، مجانا."
+    },
+    "rating": 4.7, "reviews": 96,
+    "price": 0, "currency": "TND",
+    "schedule": { "kind": "weekly", "days": ["wed"], "start": "18:30", "end": "19:45" },
+    "tags": ["running", "free", "outdoor", "sunset"]
+  },
+  {
+    "id": "evt-tunis-tempo-run",
+    "title": { "en": "Tunis Tempo Run", "fr": "Tunis Tempo Run", "ar": "جري الإيقاع تونس" },
+    "venueId": "tunis-running-crew",
+    "category": "sport",
+    "description": {
+      "en": "Early morning tempo session with warm-up, 4x800 m and cool-down.",
+      "fr": "Séance de tempo matinale : échauffement, 4x800 m et retour au calme.",
+      "ar": "حصة إيقاع صباحية: إحماء، 4×800 م وتهدئة."
+    },
+    "rating": 4.6, "reviews": 78,
+    "price": 0, "currency": "TND",
+    "schedule": { "kind": "weekly", "days": ["tue"], "start": "06:30", "end": "07:45" },
+    "tags": ["running", "free", "training"]
+  },
+  {
+    "id": "evt-club96-deep-house",
+    "title": { "en": "Deep House Night", "fr": "Deep House Night", "ar": "ليلة ديب هاوس" },
+    "venueId": "club-96",
+    "category": "nightlife",
+    "description": {
+      "en": "Resident DJs, deep and afro house, entry after 23:00.",
+      "fr": "DJs résidents, deep et afro house, entrée après 23 h.",
+      "ar": "دي جي مقيمون، ديب وأفرو هاوس، الدخول بعد 23:00."
+    },
+    "rating": 4.1, "reviews": 260,
+    "price": 40, "currency": "TND",
+    "schedule": { "kind": "weekly", "days": ["fri"], "start": "23:00", "end": "04:00" },
+    "tags": ["party", "house", "late-night"]
+  },
+  {
+    "id": "evt-lac-sundowner",
+    "title": { "en": "Rooftop Sundowner", "fr": "Rooftop Sundowner", "ar": "ساعة الغروب على السطح" },
+    "venueId": "lac-rooftop",
+    "category": "nightlife",
+    "description": {
+      "en": "Sunset cocktails with a live acoustic set, until 21:00.",
+      "fr": "Cocktails au coucher du soleil avec un set acoustique live, jusqu'à 21 h.",
+      "ar": "كوكتيلات عند الغروب مع عزف أكوستيك مباشر حتى 21:00."
+    },
+    "rating": 4.3, "reviews": 180,
+    "price": 15, "currency": "TND",
+    "schedule": { "kind": "weekly", "days": ["thu"], "start": "18:00", "end": "21:00" },
+    "tags": ["cocktails", "sunset", "live-music"]
+  },
+  {
+    "id": "evt-comedy-lac",
+    "title": { "en": "Comedy Night", "fr": "Comedy Night", "ar": "ليلة الكوميديا" },
+    "venueId": "le-golfe",
+    "category": "show",
+    "description": {
+      "en": "Stand-up in French and Arabic, five comedians, one drink included.",
+      "fr": "Stand-up en français et en arabe, cinq humoristes, une boisson incluse.",
+      "ar": "ستاند أب بالفرنسية والعربية، خمسة كوميديين، مشروب واحد مشمول."
+    },
+    "rating": 4.2, "reviews": 154,
+    "price": 20, "currency": "TND",
+    "schedule": { "kind": "weekly", "days": ["wed"], "start": "20:30", "end": "22:30" },
+    "tags": ["comedy", "show", "indoor"]
+  },
+  {
+    "id": "evt-brunch-darzitouna",
+    "title": { "en": "Tunisian Brunch", "fr": "Brunch tunisien", "ar": "فطور تونسي" },
+    "venueId": "dar-zitouna",
+    "category": "food",
+    "description": {
+      "en": "Sunday brunch with brik, eggs, pastries and mint tea, family tables.",
+      "fr": "Brunch du dimanche : brik, œufs, pâtisseries et thé à la menthe, tables familiales.",
+      "ar": "فطور الأحد مع بريك وبيض وحلويات وشاي بالنعناع، طاولات للعائلات."
+    },
+    "rating": 4.6, "reviews": 320,
+    "price": 45, "currency": "TND",
+    "schedule": { "kind": "weekly", "days": ["sun"], "start": "11:00", "end": "15:00" },
+    "tags": ["brunch", "family", "traditional"]
+  },
+  {
+    "id": "evt-flea-marsa",
+    "title": { "en": "La Marsa Flea Market", "fr": "Brocante de La Marsa", "ar": "سوق المستعمل بالمرسى" },
+    "venueId": "marche-marsa",
+    "category": "market",
+    "description": {
+      "en": "Vintage clothes, records and old furniture, free entry.",
+      "fr": "Vêtements vintage, disques et vieux meubles, entrée libre.",
+      "ar": "ملابس قديمة وأسطوانات وأثاث عتيق، الدخول مجاني."
+    },
+    "rating": 4.2, "reviews": 190,
+    "price": 0, "currency": "TND",
+    "schedule": { "kind": "weekly", "days": ["sun"], "start": "09:00", "end": "14:00" },
+    "tags": ["market", "vintage", "free"]
+  },
+  {
+    "id": "evt-yoga-rooftop",
+    "title": { "en": "Rooftop Yoga", "fr": "Yoga sur le toit", "ar": "يوغا على السطح" },
+    "venueId": "lac-rooftop",
+    "category": "wellness",
+    "description": {
+      "en": "Morning flow session for beginners, mats provided, 20 places.",
+      "fr": "Séance flow du matin pour débutants, tapis fournis, 20 places.",
+      "ar": "حصة يوغا صباحية للمبتدئين، السجاد متوفر، 20 مقعدا."
+    },
+    "rating": 4.5, "reviews": 88,
+    "price": 30, "currency": "TND",
+    "schedule": { "kind": "weekly", "days": ["sat"], "start": "08:00", "end": "09:15" },
+    "tags": ["yoga", "wellness", "morning"]
+  },
+  {
+    "id": "evt-vinyl-sky",
+    "title": { "en": "Vinyl & Cocktails", "fr": "Vinyle & Cocktails", "ar": "فينيل وكوكتيل" },
+    "venueId": "sky-lounge",
+    "category": "music",
+    "description": {
+      "en": "All-vinyl DJ set of funk and disco, no fixed entry price.",
+      "fr": "DJ set 100 % vinyle funk et disco, entrée libre.",
+      "ar": "دي جي فينيل بفانك وديسكو، الدخول غير محدد السعر."
+    },
+    "rating": 4.4, "reviews": 132,
+    "price": 20, "currency": "TND",
+    "schedule": { "kind": "weekly", "days": ["sat"], "start": "21:00", "end": "01:00" },
+    "tags": ["music", "vinyl", "cocktails"]
+  },
+  {
+    "id": "evt-carthage-openair",
+    "title": { "en": "Carthage Open-Air Concert", "fr": "Concert en plein air de Carthage", "ar": "حفل قرطاج في الهواء الطلق" },
+    "venueId": "amphitheatre-carthage",
+    "category": "music",
+    "description": {
+      "en": "Symphonic concert in the Roman amphitheatre, one night only.",
+      "fr": "Concert symphonique dans l'amphithéâtre romain, une seule soirée.",
+      "ar": "حفل سيمفوني في المدرج الروماني، ليلة واحدة فقط."
+    },
+    "rating": 4.7, "reviews": 410,
+    "price": 35, "currency": "TND",
+    "schedule": { "kind": "once", "date": "2026-12-19", "start": "19:00", "end": "22:30" },
+    "tags": ["concert", "classical", "outdoor"]
+  },
+  {
+    "id": "evt-film-week",
+    "title": { "en": "Arab Film Week", "fr": "Semaine du film arabe", "ar": "أسبوع الفيلم العربي" },
+    "venueId": "cine-club-carthage",
+    "category": "culture",
+    "description": {
+      "en": "Three Arab films in original version, with a short talk after each.",
+      "fr": "Trois films arabes en version originale, avec un débat après chaque séance.",
+      "ar": "ثلاثة أفلام عربية بالنسخة الأصلية مع نقاش قصير بعد كل عرض."
+    },
+    "rating": 4.5, "reviews": 96,
+    "price": 10, "currency": "TND",
+    "schedule": { "kind": "once", "date": "2026-12-12", "start": "18:00", "end": "23:00" },
+    "tags": ["cinema", "culture", "indoor"]
+  },
+  {
+    "id": "evt-xmas-sbs",
+    "title": { "en": "Sidi Bou Said Winter Market", "fr": "Marché d'hiver de Sidi Bou Said", "ar": "سوق الشتاء سيدي بوسعيد" },
+    "venueId": "dar-amilcar",
+    "category": "market",
+    "description": {
+      "en": "Craft stalls, mulled tea and music in the museum garden, free entry.",
+      "fr": "Stands d'artisanat, thé épicé et musique dans le jardin du musée, entrée libre.",
+      "ar": "أكشاك حرف يدوية وشاي بالتوابل وموسيقى في حديقة المتحف، الدخول مجاني."
+    },
+    "rating": 4.4, "reviews": 150,
+    "price": 0, "currency": "TND",
+    "schedule": { "kind": "once", "date": "2026-12-20", "start": "10:00", "end": "20:00" },
+    "tags": ["market", "crafts", "family", "free"]
+  },
+  {
+    "id": "evt-nye-gammarth",
+    "title": { "en": "New Year Gala", "fr": "Gala du Nouvel An", "ar": "حفل رأس السنة" },
+    "venueId": "villa-gammarth",
+    "category": "nightlife",
+    "description": {
+      "en": "Dinner, live band and beach fireworks, booking required.",
+      "fr": "Dîner, groupe live et feux d'artifice sur la plage, réservation obligatoire.",
+      "ar": "عشاء وفريق موسيقي مباشر وألعاب نارية على الشاطئ، الحجز إلزامي."
+    },
+    "rating": 4.6, "reviews": 220,
+    "price": 180, "currency": "TND",
+    "schedule": { "kind": "once", "date": "2026-12-31", "start": "21:00", "end": "02:00" },
+    "tags": ["party", "gala", "fireworks"]
+  },
+  {
+    "id": "evt-ai-meetup",
+    "title": { "en": "Tunis AI Meetup", "fr": "Meetup IA Tunis", "ar": "لقاء الذكاء الاصطناعي بتونس" },
+    "venueId": "zeste-cafe",
+    "category": "tech",
+    "description": {
+      "en": "Two talks on RAG and agents, then networking, free with registration.",
+      "fr": "Deux talks sur le RAG et les agents, puis networking, gratuit sur inscription.",
+      "ar": "محاضرتان عن RAG والوكلاء ثم شبكة تواصل، مجانا بالتسجيل."
+    },
+    "rating": 4.5, "reviews": 64,
+    "price": 0, "currency": "TND",
+    "schedule": { "kind": "once", "date": "2026-12-17", "start": "18:00", "end": "20:30" },
+    "tags": ["tech", "ai", "networking", "free"]
+  },
+  {
+    "id": "evt-padel-cup",
+    "title": { "en": "Marsa Padel Cup", "fr": "Marsa Padel Cup", "ar": "كأس المرسى للبادل" },
+    "venueId": "padel-marsa",
+    "category": "sport",
+    "description": {
+      "en": "One-day amateur tournament, 16 teams, prizes for the top three.",
+      "fr": "Tournoi amateur d'une journée, 16 équipes, prix pour les trois premiers.",
+      "ar": "بطولة هواة ليوم واحد، 16 فريقًا، جوائز للفرق الثلاثة الأولى."
+    },
+    "rating": 4.4, "reviews": 58,
+    "price": 60, "currency": "TND",
+    "schedule": { "kind": "once", "date": "2027-01-10", "start": "09:00", "end": "18:00" },
+    "tags": ["padel", "sport", "tournament"]
+  },
+  {
+    "id": "evt-museum-night",
+    "title": { "en": "Museum Night", "fr": "Nuit des musées", "ar": "ليلة المتاحف" },
+    "venueId": "dar-amilcar",
+    "category": "culture",
+    "description": {
+      "en": "Late opening with guided tours every 30 minutes, ticket 8 TND.",
+      "fr": "Ouverture tardive avec visites guidées toutes les 30 minutes, billet 8 TND.",
+      "ar": "فتح متأخر مع جولات مرشدة كل 30 دقيقة، التذكرة 8 دينار."
+    },
+    "rating": 4.3, "reviews": 74,
+    "price": 8, "currency": "TND",
+    "schedule": { "kind": "once", "date": "2027-01-16", "start": "18:00", "end": "22:00" },
+    "tags": ["museum", "culture", "guided-tour"]
+  }
+]

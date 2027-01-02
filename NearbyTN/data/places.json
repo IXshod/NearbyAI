@@ -1,0 +1,617 @@
+[
+  {
+    "id": "bistro-marsa",
+    "name": { "en": "Le Bistro de la Marsa", "fr": "Le Bistro de la Marsa", "ar": "لو بيسترو المرسى" },
+    "category": "restaurant",
+    "city": "la_marsa",
+    "lat": 36.8788, "lon": 10.3242,
+    "description": {
+      "en": "Neighbourhood bistro with a sea-facing terrace, fresh fish and a short seasonal menu.",
+      "fr": "Bistro de quartier avec terrasse face à la mer, poisson frais et une carte courte de saison.",
+      "ar": "بيسترو في الحي بتراس يطل على البحر، سمك طازج وقائمة قصيرة موسمية."
+    },
+    "address": { "en": "12 Rue de la Liberté, La Marsa", "fr": "12 rue de la Liberté, La Marsa", "ar": "12 شارع الحرية، المرسى" },
+    "rating": 4.5, "reviews": 812,
+    "ratingBreakdown": { "food": 4.6, "service": 4.3, "atmosphere": 4.5, "value": 4.1 },
+    "priceLevel": 2,
+    "tags": ["terrace", "seafood", "date-night"],
+    "features": ["outdoor", "wifi", "card", "parking"],
+    "phone": "+216 71 748 210",
+    "website": "https://bistro-marsa.example.tn",
+    "hours": { "all": "12:00-23:30", "closed": ["mon"] }
+  },
+  {
+    "id": "dar-zitouna",
+    "name": { "en": "Dar Zitouna", "fr": "Dar Zitouna", "ar": "دار الزيتونة" },
+    "category": "restaurant",
+    "city": "la_marsa",
+    "lat": 36.8801, "lon": 10.3271,
+    "description": {
+      "en": "Traditional Tunisian house serving couscous, brik and grilled lamb in a tiled courtyard.",
+      "fr": "Maison tunisienne traditionnelle : couscous, brik et agneau grillé dans un patio carrelé.",
+      "ar": "بيت تونسي تقليدي يقدم الكسكسي والبريك ولحم الخروف المشوي في فناء مبلط."
+    },
+    "address": { "en": "5 Rue Sidi Salah, La Marsa", "fr": "5 rue Sidi Salah, La Marsa", "ar": "5 شارع سيدي صالح، المرسى" },
+    "rating": 4.7, "reviews": 1204,
+    "ratingBreakdown": { "food": 4.8, "service": 4.5, "atmosphere": 4.8, "value": 4.3 },
+    "priceLevel": 3,
+    "tags": ["traditional", "family", "vegetarian"],
+    "features": ["outdoor", "card", "accessible", "reservation"],
+    "phone": "+216 71 743 118",
+    "website": "https://dar-zitouna.example.tn",
+    "hours": { "all": "12:00-23:00" }
+  },
+  {
+    "id": "cafe-el-marsa",
+    "name": { "en": "Café El Marsa", "fr": "Café El Marsa", "ar": "مقهى المرسى" },
+    "category": "cafe",
+    "city": "la_marsa",
+    "lat": 36.8823, "lon": 10.3220,
+    "description": {
+      "en": "Corner café with strong coffee, mint tea and a small terrace above the market street.",
+      "fr": "Café de quartier : café serré, thé à la menthe et petite terrasse au-dessus du marché.",
+      "ar": "مقهى في زاوية الشارع يقدم قهوة قوية وشاي بالنعناع وتراس صغير فوق سوق الحي."
+    },
+    "address": { "en": "3 Avenue Habib Bourguiba, La Marsa", "fr": "3 avenue Habib Bourguiba, La Marsa", "ar": "3 شارع الحبيب بورقيبة، المرسى" },
+    "rating": 4.2, "reviews": 640,
+    "ratingBreakdown": { "food": 4.1, "service": 4.0, "atmosphere": 4.4, "value": 4.5 },
+    "priceLevel": 1,
+    "tags": ["coffee", "terrace", "cheap"],
+    "features": ["outdoor", "wifi"],
+    "phone": "+216 71 729 044",
+    "hours": { "all": "07:00-23:00" }
+  },
+  {
+    "id": "marsa-run-club",
+    "name": { "en": "Marsa Run Club", "fr": "Marsa Run Club", "ar": "نادي المرسى للجري" },
+    "category": "sport",
+    "city": "la_marsa",
+    "lat": 36.8845, "lon": 10.3186,
+    "description": {
+      "en": "Free community running club meeting on the corniche for easy 5K and 10K group runs.",
+      "fr": "Club de course gratuit qui se retrouve sur la corniche pour des sorties de 5 et 10 km.",
+      "ar": "نادي جري مجتمعي مجاني يلتقي على الكورنيش لتمارين جماعية 5 و10 كلم."
+    },
+    "address": { "en": "Corniche de La Marsa, meeting point at the lighthouse", "fr": "Corniche de La Marsa, point de rendez-vous au phare", "ar": "كورنيش المرسى، نقطة اللقاء عند المنارة" },
+    "rating": 4.8, "reviews": 96,
+    "ratingBreakdown": { "organisation": 4.9, "atmosphere": 4.8, "value": 5.0, "coaching": 4.6 },
+    "priceLevel": 0,
+    "tags": ["running", "outdoor", "free", "community"],
+    "features": ["outdoor", "accessible", "free"],
+    "phone": "+216 22 114 900",
+    "website": "https://marsarun.example.tn",
+    "hours": { "all": "06:00-09:00", "closed": ["mon", "tue", "thu", "fri", "sun"] }
+  },
+  {
+    "id": "club-96",
+    "name": { "en": "Le Club 96", "fr": "Le Club 96", "ar": "لو كلوب 96" },
+    "category": "nightclub",
+    "city": "la_marsa",
+    "lat": 36.8770, "lon": 10.3305,
+    "description": {
+      "en": "Nightclub with house and dance music, three bars and a covered smoking terrace.",
+      "fr": "Boîte de nuit house et dance, trois bars et une terrasse fumeurs couverte.",
+      "ar": "ملهى ليلي بموسيقى هاوس ودانس، ثلاثة بارات وتراس مغلق للمدخنين."
+    },
+    "address": { "en": "Zone touristique, La Marsa beach road", "fr": "Zone touristique, route de la plage, La Marsa", "ar": "المنطقة السياحية، طريق الشاطئ، المرسى" },
+    "rating": 4.0, "reviews": 430,
+    "ratingBreakdown": { "music": 4.3, "service": 3.8, "atmosphere": 4.2, "value": 3.6 },
+    "priceLevel": 3,
+    "tags": ["party", "house", "late-night", "dance"],
+    "features": ["card", "parking", "smoking-area"],
+    "phone": "+216 71 737 596",
+    "hours": { "all": "23:00-04:00", "closed": ["mon", "tue", "wed", "sun"] }
+  },
+  {
+    "id": "padel-marsa",
+    "name": { "en": "Marsa Padel Arena", "fr": "Marsa Padel Arena", "ar": "أرينا المرسى للبادل" },
+    "category": "sport",
+    "city": "la_marsa",
+    "lat": 36.8862, "lon": 10.3152,
+    "description": {
+      "en": "Six covered padel courts, racket rental and a coach for beginners every evening.",
+      "fr": "Six terrains de padel couverts, location de raquettes et un coach débutants chaque soir.",
+      "ar": "ستة ملاعب بادل مغطاة، كراء مضارب ومدرب للمبتدئين كل مساء."
+    },
+    "address": { "en": "Rue Ibn Khaldoun, La Marsa", "fr": "rue Ibn Khaldoun, La Marsa", "ar": "شارع ابن خلدون، المرسى" },
+    "rating": 4.6, "reviews": 218,
+    "ratingBreakdown": { "facilities": 4.7, "organisation": 4.5, "value": 4.4, "coaching": 4.5 },
+    "priceLevel": 2,
+    "tags": ["padel", "sport", "coaching", "indoor"],
+    "features": ["card", "parking", "rental", "indoor"],
+    "phone": "+216 71 745 332",
+    "hours": { "all": "08:00-23:00" }
+  },
+  {
+    "id": "marche-marsa",
+    "name": { "en": "La Marsa Central Market", "fr": "Marché central de La Marsa", "ar": "سوق المرسى المركزي" },
+    "category": "market",
+    "city": "la_marsa",
+    "lat": 36.8795, "lon": 10.3260,
+    "description": {
+      "en": "Daily market with fruit, spices, cheese and a row of cheap sandwich counters.",
+      "fr": "Marché quotidien avec fruits, épices, fromages et une allée de sandwichs bon marché.",
+      "ar": "سوق يومي للفواكه والتوابل والجبن مع صف من محلات السندويتش الرخيصة."
+    },
+    "address": { "en": "Rue du Marché, La Marsa", "fr": "rue du Marché, La Marsa", "ar": "شارع السوق، المرسى" },
+    "rating": 4.3, "reviews": 355,
+    "ratingBreakdown": { "freshness": 4.5, "service": 4.2, "atmosphere": 4.3, "value": 4.6 },
+    "priceLevel": 1,
+    "tags": ["market", "local", "cheap", "food"],
+    "features": ["cash", "outdoor"],
+    "hours": { "all": "07:00-14:00", "closed": ["mon"] }
+  },
+  {
+    "id": "villa-gammarth",
+    "name": { "en": "Villa Gammarth Beach Club", "fr": "Villa Gammarth Beach Club", "ar": "فيلا قمرت بيتش كلوب" },
+    "category": "outdoor",
+    "city": "gammarth",
+    "lat": 36.9110, "lon": 10.2960,
+    "description": {
+      "en": "Beach club with sunbeds, a pool, a restaurant and sunset music on Fridays.",
+      "fr": "Beach club avec transats, piscine, restaurant et musique au coucher du soleil le vendredi.",
+      "ar": "بيتش كلوب بكراسي شمسية ومسبح ومطعم وموسيقى عند الغروب أيام الجمعة."
+    },
+    "address": { "en": "Route de la plage, Gammarth", "fr": "route de la plage, Gammarth", "ar": "طريق الشاطئ، قمرت" },
+    "rating": 4.4, "reviews": 780,
+    "ratingBreakdown": { "facilities": 4.4, "service": 4.1, "atmosphere": 4.7, "value": 3.9 },
+    "priceLevel": 3,
+    "tags": ["beach", "pool", "family", "sunset"],
+    "features": ["outdoor", "parking", "card", "accessible", "kids-area"],
+    "phone": "+216 71 913 004",
+    "hours": { "all": "09:00-20:00" }
+  },
+  {
+    "id": "olivier-grill",
+    "name": { "en": "L'Olivier Grill", "fr": "L'Olivier Grill", "ar": "المطعم المشوي الزيتونة" },
+    "category": "restaurant",
+    "city": "gammarth",
+    "lat": 36.9052, "lon": 10.3010,
+    "description": {
+      "en": "Grill restaurant with charcoal meat, fish of the day and a garden for families.",
+      "fr": "Restaurant grill : viandes au charbon, poisson du jour et jardin pour les familles.",
+      "ar": "مطعم مشويات على الفحم، سمك اليوم وحديقة للعائلات."
+    },
+    "address": { "en": "14 Avenue de la Plage, Gammarth", "fr": "14 avenue de la Plage, Gammarth", "ar": "14 شارع الشاطئ، قمرت" },
+    "rating": 4.3, "reviews": 512,
+    "ratingBreakdown": { "food": 4.5, "service": 4.2, "atmosphere": 4.1, "value": 4.0 },
+    "priceLevel": 2,
+    "tags": ["grill", "family", "garden"],
+    "features": ["outdoor", "parking", "card", "kids-area"],
+    "phone": "+216 71 913 771",
+    "hours": { "all": "12:00-23:00" }
+  },
+  {
+    "id": "sky-lounge",
+    "name": { "en": "Sky Lounge Gammarth", "fr": "Sky Lounge Gammarth", "ar": "سكاي لاونج قمرت" },
+    "category": "bar",
+    "city": "gammarth",
+    "lat": 36.9078, "lon": 10.2935,
+    "description": {
+      "en": "Rooftop cocktail bar with sea view, vinyl DJ sets and a short tapas menu.",
+      "fr": "Bar à cocktails sur le toit, vue sur la mer, DJ vinyls et petite carte de tapas.",
+      "ar": "بار كوكتيل على السطح بإطلالة على البحر، دي جي فينيل وقائمة مقبلات قصيرة."
+    },
+    "address": { "en": "7 Rue de la Mer, Gammarth", "fr": "7 rue de la Mer, Gammarth", "ar": "7 شارع البحر، قمرت" },
+    "rating": 4.1, "reviews": 288,
+    "ratingBreakdown": { "drinks": 4.2, "service": 3.9, "atmosphere": 4.5, "value": 3.7 },
+    "priceLevel": 3,
+    "tags": ["cocktails", "rooftop", "sunset", "music"],
+    "features": ["outdoor", "card", "smoking-area"],
+    "phone": "+216 71 917 220",
+    "hours": { "all": "18:00-02:00", "sun": "16:00-24:00", "closed": ["mon", "tue", "wed"] }
+  },
+  {
+    "id": "gammarth-run",
+    "name": { "en": "Gammarth Sunset Run", "fr": "Gammarth Sunset Run", "ar": "جري الغروب بقمرت" },
+    "category": "sport",
+    "city": "gammarth",
+    "lat": 36.9135, "lon": 10.2905,
+    "description": {
+      "en": "Free evening running group along the coast road, all levels, 6 km loop.",
+      "fr": "Groupe de course gratuit le long de la côte, tous niveaux, boucle de 6 km.",
+      "ar": "مجموعة جري مسائية مجانية على الطريق الساحلي، كل المستويات، حلقة 6 كلم."
+    },
+    "address": { "en": "Gammarth beach car park", "fr": "parking de la plage de Gammarth", "ar": "موقف شاطئ قمرت" },
+    "rating": 4.7, "reviews": 74,
+    "ratingBreakdown": { "organisation": 4.8, "atmosphere": 4.7, "value": 5.0, "coaching": 4.4 },
+    "priceLevel": 0,
+    "tags": ["running", "outdoor", "free", "sunset"],
+    "features": ["outdoor", "free"],
+    "phone": "+216 55 620 118",
+    "hours": { "all": "06:30-20:00", "closed": ["mon", "tue", "thu", "fri", "sat", "sun"] }
+  },
+  {
+    "id": "nautique-gammarth",
+    "name": { "en": "Club Nautique Gammarth", "fr": "Club Nautique Gammarth", "ar": "النادي البحري قمرت" },
+    "category": "sport",
+    "city": "gammarth",
+    "lat": 36.9096, "lon": 10.2871,
+    "description": {
+      "en": "Sailing and kayak club with beginner lessons, boat rental and a small beach bar.",
+      "fr": "Club de voile et kayak : cours débutants, location de bateaux et petit bar de plage.",
+      "ar": "نادي للإبحار والكاياك بدروس للمبتدئين وكراء قوارب وبار صغير على الشاطئ."
+    },
+    "address": { "en": "Port de Gammarth", "fr": "port de Gammarth", "ar": "ميناء قمرت" },
+    "rating": 4.5, "reviews": 164,
+    "ratingBreakdown": { "facilities": 4.4, "coaching": 4.6, "value": 4.3, "atmosphere": 4.6 },
+    "priceLevel": 2,
+    "tags": ["sailing", "kayak", "outdoor", "lessons"],
+    "features": ["outdoor", "rental", "card", "parking"],
+    "phone": "+216 71 911 452",
+    "hours": { "all": "08:00-18:00", "closed": ["sun"] }
+  },
+  {
+    "id": "cafe-des-nattes",
+    "name": { "en": "Café des Nattes", "fr": "Café des Nattes", "ar": "مقهى الحصائر" },
+    "category": "cafe",
+    "city": "sidi_bou_said",
+    "lat": 36.8703, "lon": 10.3419,
+    "description": {
+      "en": "Historic café with mint tea and views over the bay of Tunis from the roof terrace.",
+      "fr": "Café historique, thé à la menthe et vue sur le golfe de Tunis depuis la terrasse.",
+      "ar": "مقهى عريق يقدم الشاي بالنعناع وإطلالة على خليج تونس من سطحه."
+    },
+    "address": { "en": "Rue Sidi Bou Said, Sidi Bou Said", "fr": "rue Sidi Bou Said, Sidi Bou Said", "ar": "شارع سيدي بوسعيد، سيدي بوسعيد" },
+    "rating": 4.4, "reviews": 1502,
+    "ratingBreakdown": { "drinks": 4.4, "service": 4.0, "atmosphere": 4.9, "value": 4.3 },
+    "priceLevel": 1,
+    "tags": ["coffee", "tea", "view", "tourist"],
+    "features": ["outdoor", "cash"],
+    "hours": { "all": "08:00-23:00" }
+  },
+  {
+    "id": "dar-amilcar",
+    "name": { "en": "Dar Amilcar Museum", "fr": "Musée Dar Amilcar", "ar": "متحف دار أميلكار" },
+    "category": "culture",
+    "city": "sidi_bou_said",
+    "lat": 36.8683, "lon": 10.3403,
+    "description": {
+      "en": "Small museum of Mediterranean history with temporary art shows in a restored villa.",
+      "fr": "Petit musée d'histoire méditerranéenne avec expositions temporaires dans une villa restaurée.",
+      "ar": "متحف صغير لتاريخ المتوسط مع معارض فنية مؤقتة في فيلا مرممة."
+    },
+    "address": { "en": "8 Rue Hédi Zarrouk, Sidi Bou Said", "fr": "8 rue Hédi Zarrouk, Sidi Bou Said", "ar": "8 شارع الهادي زروق، سيدي بوسعيد" },
+    "rating": 4.6, "reviews": 402,
+    "ratingBreakdown": { "collection": 4.7, "guide": 4.5, "atmosphere": 4.7, "value": 4.4 },
+    "priceLevel": 1,
+    "tags": ["museum", "art", "culture", "indoor"],
+    "features": ["indoor", "card", "accessible", "guided-tour"],
+    "phone": "+216 71 740 318",
+    "hours": { "all": "09:30-17:00", "closed": ["mon"] }
+  },
+  {
+    "id": "la-falaise",
+    "name": { "en": "La Falaise", "fr": "La Falaise", "ar": "لا فليز" },
+    "category": "restaurant",
+    "city": "sidi_bou_said",
+    "lat": 36.8719, "lon": 10.3447,
+    "description": {
+      "en": "Seafood restaurant on the cliff path with grilled fish and a sunset terrace.",
+      "fr": "Restaurant de poisson sur le sentier de la falaise, poisson grillé et terrasse au coucher du soleil.",
+      "ar": "مطعم أسماك على مسار الجرف مع سمك مشوي وتراس للغروب."
+    },
+    "address": { "en": "Chemin de la Falaise, Sidi Bou Said", "fr": "chemin de la Falaise, Sidi Bou Said", "ar": "طريق الجرف، سيدي بوسعيد" },
+    "rating": 4.5, "reviews": 690,
+    "ratingBreakdown": { "food": 4.7, "service": 4.2, "atmosphere": 4.8, "value": 3.9 },
+    "priceLevel": 3,
+    "tags": ["seafood", "view", "sunset", "date-night"],
+    "features": ["outdoor", "card", "reservation"],
+    "phone": "+216 71 744 869",
+    "hours": { "all": "12:00-23:00" }
+  },
+  {
+    "id": "jazz-club-sbs",
+    "name": { "en": "Sidi Bou Said Jazz Club", "fr": "Sidi Bou Said Jazz Club", "ar": "نادي الجاز سيدي بوسعيد" },
+    "category": "nightclub",
+    "city": "sidi_bou_said",
+    "lat": 36.8677, "lon": 10.3432,
+    "description": {
+      "en": "Intimate live-music club for jazz and soul trios, with a small dance floor.",
+      "fr": "Club de musique live intimiste pour trios jazz et soul, petite piste de danse.",
+      "ar": "نادي موسيقى حية حميمي لعزف الجاز والسول، مع مساحة رقص صغيرة."
+    },
+    "address": { "en": "2 Rue des Fleurs, Sidi Bou Said", "fr": "2 rue des Fleurs, Sidi Bou Said", "ar": "2 شارع الأزهار، سيدي بوسعيد" },
+    "rating": 4.3, "reviews": 220,
+    "ratingBreakdown": { "music": 4.8, "service": 4.0, "atmosphere": 4.5, "value": 3.9 },
+    "priceLevel": 2,
+    "tags": ["jazz", "live-music", "night", "date-night"],
+    "features": ["card", "reservation", "indoor"],
+    "phone": "+216 71 740 902",
+    "hours": { "all": "20:00-02:00", "closed": ["mon", "tue", "wed", "sun"] }
+  },
+  {
+    "id": "amphitheatre-carthage",
+    "name": { "en": "Carthage Amphitheatre", "fr": "Amphithéâtre de Carthage", "ar": "مدرج قرطاج" },
+    "category": "culture",
+    "city": "carthage",
+    "lat": 36.8533, "lon": 10.3233,
+    "description": {
+      "en": "Roman amphitheatre used for open-air concerts and the summer festival.",
+      "fr": "Amphithéâtre romain utilisé pour des concerts en plein air et le festival d'été.",
+      "ar": "مدرج روماني يُستعمل للحفلات في الهواء الطلق ومهرجان الصيف."
+    },
+    "address": { "en": "Colline de Byrsa, Carthage", "fr": "colline de Byrsa, Carthage", "ar": "تل بيرصا، قرطاج" },
+    "rating": 4.7, "reviews": 2310,
+    "ratingBreakdown": { "heritage": 4.9, "organisation": 4.3, "atmosphere": 4.8, "value": 4.5 },
+    "priceLevel": 1,
+    "tags": ["history", "concert", "outdoor", "tourist"],
+    "features": ["outdoor", "cash", "guided-tour"],
+    "hours": { "all": "09:00-18:00" }
+  },
+  {
+    "id": "cine-club-carthage",
+    "name": { "en": "Ciné Club Carthage", "fr": "Ciné Club Carthage", "ar": "سيني كلوب قرطاج" },
+    "category": "culture",
+    "city": "carthage",
+    "lat": 36.8572, "lon": 10.3276,
+    "description": {
+      "en": "Art-house cinema with two screens, original-version films and a small café.",
+      "fr": "Cinéma d'art et essai avec deux salles, films en version originale et un petit café.",
+      "ar": "سينما فنية بقاعتين، أفلام بالنسخة الأصلية ومقهى صغير."
+    },
+    "address": { "en": "Rue de Rome, Carthage", "fr": "rue de Rome, Carthage", "ar": "شارع روما، قرطاج" },
+    "rating": 4.4, "reviews": 130,
+    "ratingBreakdown": { "programming": 4.6, "comfort": 4.2, "atmosphere": 4.4, "value": 4.5 },
+    "priceLevel": 1,
+    "tags": ["cinema", "culture", "indoor"],
+    "features": ["indoor", "card", "accessible"],
+    "phone": "+216 71 730 155",
+    "hours": { "all": "17:00-23:00", "closed": ["mon"] }
+  },
+  {
+    "id": "le-golfe",
+    "name": { "en": "Le Golfe", "fr": "Le Golfe", "ar": "لو غولف" },
+    "category": "restaurant",
+    "city": "le_lac",
+    "lat": 36.8432, "lon": 10.2721,
+    "description": {
+      "en": "Lakeside restaurant for business lunches, with a large terrace and a set menu.",
+      "fr": "Restaurant au bord du lac pour déjeuners d'affaires, grande terrasse et menu du jour.",
+      "ar": "مطعم على ضفاف البحيرة لغداء العمل، بتراس كبير وقائمة يومية."
+    },
+    "address": { "en": "Rue du Lac Turkana, Les Berges du Lac", "fr": "rue du Lac Turkana, Les Berges du Lac", "ar": "شارع بحيرة توركانا، ضفاف البحيرة" },
+    "rating": 4.4, "reviews": 910,
+    "ratingBreakdown": { "food": 4.4, "service": 4.5, "atmosphere": 4.3, "value": 3.8 },
+    "priceLevel": 3,
+    "tags": ["business", "terrace", "mediterranean"],
+    "features": ["outdoor", "wifi", "card", "parking", "reservation"],
+    "phone": "+216 71 962 600",
+    "hours": { "all": "12:00-24:00" }
+  },
+  {
+    "id": "lac-rooftop",
+    "name": { "en": "Lac 2 Rooftop", "fr": "Lac 2 Rooftop", "ar": "روف توب البحيرة 2" },
+    "category": "bar",
+    "city": "le_lac",
+    "lat": 36.8398, "lon": 10.2762,
+    "description": {
+      "en": "Rooftop bar with lake view, sunset cocktails and weekend evening events.",
+      "fr": "Bar sur le toit avec vue sur le lac, cocktails au coucher du soleil et soirées le week-end.",
+      "ar": "بار على السطح بإطلالة على البحيرة، كوكتيلات عند الغروب وأمسيات في نهاية الأسبوع."
+    },
+    "address": { "en": "Rue du Lac Léman, Les Berges du Lac 2", "fr": "rue du Lac Léman, Les Berges du Lac 2", "ar": "شارع بحيرة ليمان، ضفاف البحيرة 2" },
+    "rating": 4.2, "reviews": 340,
+    "ratingBreakdown": { "drinks": 4.1, "service": 4.0, "atmosphere": 4.6, "value": 3.8 },
+    "priceLevel": 3,
+    "tags": ["rooftop", "cocktails", "sunset", "view"],
+    "features": ["outdoor", "card", "parking"],
+    "phone": "+216 71 962 310",
+    "hours": { "all": "18:00-02:00", "closed": ["mon", "sun"] }
+  },
+  {
+    "id": "zeste-cafe",
+    "name": { "en": "Zeste Café", "fr": "Zeste Café", "ar": "زست كافي" },
+    "category": "cafe",
+    "city": "le_lac",
+    "lat": 36.8410, "lon": 10.2695,
+    "description": {
+      "en": "Work-friendly café with fast wifi, power sockets and a quiet back room.",
+      "fr": "Café pour travailler : wifi rapide, prises électriques et salle arrière calme.",
+      "ar": "مقهى مناسب للعمل بواي فاي سريع ومقابس كهرباء وقاعة هادئة في الخلف."
+    },
+    "address": { "en": "Rue du Lac Victoria, Les Berges du Lac", "fr": "rue du Lac Victoria, Les Berges du Lac", "ar": "شارع بحيرة فيكتوريا، ضفاف البحيرة" },
+    "rating": 4.0, "reviews": 275,
+    "ratingBreakdown": { "drinks": 4.0, "service": 4.0, "atmosphere": 4.1, "value": 3.9 },
+    "priceLevel": 1,
+    "tags": ["coffee", "wifi", "work", "quiet"],
+    "features": ["wifi", "card", "indoor", "accessible"],
+    "hours": { "all": "07:30-19:00", "closed": ["sun"] }
+  },
+  {
+    "id": "mall-cinema",
+    "name": { "en": "Tunisia Mall Cinema", "fr": "Cinéma Tunisia Mall", "ar": "سينما تونيزيا مول" },
+    "category": "culture",
+    "city": "le_lac",
+    "lat": 36.8449, "lon": 10.2790,
+    "description": {
+      "en": "Multiplex cinema with eight screens, dubbed and original-version films.",
+      "fr": "Cinéma multiplex de huit salles, films doublés et en version originale.",
+      "ar": "سينما متعددة القاعات بثماني شاشات، أفلام مدبلجة وبالنسخة الأصلية."
+    },
+    "address": { "en": "Tunisia Mall, Les Berges du Lac 2", "fr": "Tunisia Mall, Les Berges du Lac 2", "ar": "تونيزيا مول، ضفاف البحيرة 2" },
+    "rating": 4.1, "reviews": 1180,
+    "ratingBreakdown": { "comfort": 4.4, "programming": 4.0, "service": 3.9, "value": 3.8 },
+    "priceLevel": 2,
+    "tags": ["cinema", "family", "indoor"],
+    "features": ["indoor", "card", "parking", "accessible"],
+    "phone": "+216 71 962 980",
+    "hours": { "all": "11:00-23:30" }
+  },
+  {
+    "id": "escape-lac",
+    "name": { "en": "Escape Room Lac", "fr": "Escape Room Lac", "ar": "غرفة الهروب البحيرة" },
+    "category": "activity",
+    "city": "le_lac",
+    "lat": 36.8381, "lon": 10.2739,
+    "description": {
+      "en": "Four escape rooms for teams of two to six, with two rooms for children.",
+      "fr": "Quatre escape rooms pour équipes de deux à six, dont deux salles pour enfants.",
+      "ar": "أربع غرف هروب لفرق من شخصين إلى ستة، منها غرفتان للأطفال."
+    },
+    "address": { "en": "Rue du Lac Malawi, Les Berges du Lac", "fr": "rue du Lac Malawi, Les Berges du Lac", "ar": "شارع بحيرة مالاوي، ضاف البحيرة" },
+    "rating": 4.6, "reviews": 512,
+    "ratingBreakdown": { "puzzles": 4.7, "staff": 4.7, "atmosphere": 4.5, "value": 4.3 },
+    "priceLevel": 2,
+    "tags": ["games", "family", "indoor", "group"],
+    "features": ["indoor", "card", "reservation", "kids-area"],
+    "phone": "+216 71 962 744",
+    "hours": { "all": "14:00-23:00" }
+  },
+  {
+    "id": "petit-thai",
+    "name": { "en": "Le Petit Thai", "fr": "Le Petit Thai", "ar": "لو بتي تاي" },
+    "category": "restaurant",
+    "city": "le_lac",
+    "lat": 36.8402, "lon": 10.2658,
+    "description": {
+      "en": "Small Thai kitchen with curries, noodles and takeaway boxes.",
+      "fr": "Petite cuisine thaïe : currys, nouilles et plats à emporter.",
+      "ar": "مطبخ تايلاندي صغير بالكاري والنودلز وأطباق للسفري."
+    },
+    "address": { "en": "Rue du Lac Constance, Les Berges du Lac", "fr": "rue du Lac Constance, Les Berges du Lac", "ar": "شارع بحيرة كونستانس، ضفاف البحيرة" },
+    "rating": 4.2, "reviews": 388,
+    "ratingBreakdown": { "food": 4.4, "service": 4.1, "atmosphere": 3.9, "value": 4.2 },
+    "priceLevel": 2,
+    "tags": ["thai", "takeaway", "spicy", "cheap"],
+    "features": ["card", "takeaway", "indoor"],
+    "hours": { "all": "12:00-23:00", "closed": ["tue"] }
+  },
+  {
+    "id": "dar-el-jeld",
+    "name": { "en": "Dar El Jeld", "fr": "Dar El Jeld", "ar": "دار الجلد" },
+    "category": "restaurant",
+    "city": "tunis_centre",
+    "lat": 36.7989, "lon": 10.1706,
+    "description": {
+      "en": "Fine Tunisian dining in a restored medina palace with a rooftop terrace.",
+      "fr": "Cuisine tunisienne raffinée dans un palais restauré de la médina, avec terrasse sur le toit.",
+      "ar": "مطعم تونسي راقٍ في قصر مرمم بالمدينة العتيقة مع تراس على السطح."
+    },
+    "address": { "en": "5 Rue Dar El Jeld, Medina of Tunis", "fr": "5 rue Dar El Jeld, médina de Tunis", "ar": "5 شارع دار الجلد، المدينة العتيقة بتونس" },
+    "rating": 4.6, "reviews": 1620,
+    "ratingBreakdown": { "food": 4.7, "service": 4.6, "atmosphere": 4.9, "value": 4.0 },
+    "priceLevel": 3,
+    "tags": ["traditional", "fine-dining", "rooftop", "date-night"],
+    "features": ["card", "reservation", "rooftop", "accessible"],
+    "phone": "+216 71 560 916",
+    "hours": { "all": "12:00-23:00" }
+  },
+  {
+    "id": "theatre-municipal",
+    "name": { "en": "Théâtre Municipal de Tunis", "fr": "Théâtre municipal de Tunis", "ar": "المسرح البلدي بتونس" },
+    "category": "culture",
+    "city": "tunis_centre",
+    "lat": 36.7997, "lon": 10.1790,
+    "description": {
+      "en": "Historic opera house with classical concerts, theatre and dance in the season.",
+      "fr": "Opéra historique avec concerts classiques, théâtre et danse pendant la saison.",
+      "ar": "أوبرا تاريخية تقدم حفلات كلاسيكية ومسرحًا ورقصًا في الموسم."
+    },
+    "address": { "en": "Avenue Habib Bourguiba, Tunis", "fr": "avenue Habib Bourguiba, Tunis", "ar": "شارع الحبيب بورقيبة، تونس" },
+    "rating": 4.5, "reviews": 720,
+    "ratingBreakdown": { "programming": 4.6, "comfort": 4.2, "atmosphere": 4.8, "value": 4.6 },
+    "priceLevel": 1,
+    "tags": ["theatre", "concert", "culture", "indoor"],
+    "features": ["indoor", "card", "accessible"],
+    "phone": "+216 71 347 820",
+    "hours": { "all": "10:00-19:00", "closed": ["mon"] }
+  },
+  {
+    "id": "souk-attarine",
+    "name": { "en": "Souk El Attarine", "fr": "Souk El Attarine", "ar": "سوق العطارين" },
+    "category": "market",
+    "city": "tunis_centre",
+    "lat": 36.7981, "lon": 10.1712,
+    "description": {
+      "en": "Perfume and spice souk in the medina, with traditional distilleries and fixed prices.",
+      "fr": "Souk des parfums et des épices dans la médina, distilleries traditionnelles et prix fixes.",
+      "ar": "سوق العطور والتوابل في المدينة العتيقة، مع مصانع تقطير تقليدية وأسعار ثابتة."
+    },
+    "address": { "en": "Souk El Attarine, Medina of Tunis", "fr": "souk El Attarine, médina de Tunis", "ar": "سوق العطارين، المدينة العتيقة بتونس" },
+    "rating": 4.3, "reviews": 950,
+    "ratingBreakdown": { "choice": 4.4, "service": 4.1, "atmosphere": 4.6, "value": 4.2 },
+    "priceLevel": 1,
+    "tags": ["souk", "spices", "perfume", "tourist"],
+    "features": ["cash", "guided-tour"],
+    "hours": { "all": "08:00-18:00", "closed": ["sun"] }
+  },
+  {
+    "id": "le-baroque",
+    "name": { "en": "Le Baroque", "fr": "Le Baroque", "ar": "لو باروك" },
+    "category": "nightclub",
+    "city": "tunis_centre",
+    "lat": 36.8021, "lon": 10.1820,
+    "description": {
+      "en": "Large club with commercial dance music, a big dance floor and a late kitchen.",
+      "fr": "Grande boîte de nuit, musique dance commerciale, grande piste et cuisine tardive.",
+      "ar": "ملهى كبير بموسيقى دانس تجارية وأرضية رقص واسعة ومطبخ مفتوح لوقت متأخر."
+    },
+    "address": { "en": "Avenue de Paris, Tunis", "fr": "avenue de Paris, Tunis", "ar": "شارع باريس، تونس" },
+    "rating": 3.9, "reviews": 610,
+    "ratingBreakdown": { "music": 4.0, "service": 3.6, "atmosphere": 4.1, "value": 3.5 },
+    "priceLevel": 2,
+    "tags": ["party", "dance", "late-night"],
+    "features": ["card", "parking", "smoking-area"],
+    "phone": "+216 71 344 190",
+    "hours": { "all": "23:00-04:00", "closed": ["mon", "tue", "wed", "thu", "sun"] }
+  },
+  {
+    "id": "hammam-el-bey",
+    "name": { "en": "Hammam El Bey", "fr": "Hammam El Bey", "ar": "حمام الباي" },
+    "category": "wellness",
+    "city": "tunis_centre",
+    "lat": 36.7968, "lon": 10.1732,
+    "description": {
+      "en": "Traditional hammam with steam rooms, black-soap scrub and a women-only morning slot.",
+      "fr": "Hammam traditionnel : vapeur, gommage au savon noir et créneau réservé aux femmes le matin.",
+      "ar": "حمام تقليدي بغرف بخار وتقشير بالصابون الأسود وفترة صباحية للنساء فقط."
+    },
+    "address": { "en": "Rue Sidi Ben Arous, Tunis", "fr": "rue Sidi Ben Arous, Tunis", "ar": "شارع سيدي بن عروس، تونس" },
+    "rating": 4.4, "reviews": 300,
+    "ratingBreakdown": { "cleanliness": 4.4, "service": 4.3, "atmosphere": 4.5, "value": 4.6 },
+    "priceLevel": 1,
+    "tags": ["hammam", "spa", "traditional", "relax"],
+    "features": ["cash", "indoor"],
+    "hours": { "all": "09:00-20:00" }
+  },
+  {
+    "id": "tunis-running-crew",
+    "name": { "en": "Tunis Running Crew", "fr": "Tunis Running Crew", "ar": "فريق تونس للجري" },
+    "category": "sport",
+    "city": "tunis_centre",
+    "lat": 36.8005, "lon": 10.1810,
+    "description": {
+      "en": "Morning running crew on Avenue Bourguiba, free sessions with warm-up and pace groups.",
+      "fr": "Crew de course matinal sur l'avenue Bourguiba, séances gratuites avec échauffement et groupes de rythme.",
+      "ar": "فريق جري صباحي في شارع بورقيبة، حصص مجانية مع إحماء ومجموعات سرعة."
+    },
+    "address": { "en": "Avenue Habib Bourguiba, Tunis", "fr": "avenue Habib Bourguiba, Tunis", "ar": "شارع الحبيب بورقيبة، تونس" },
+    "rating": 4.8, "reviews": 120,
+    "ratingBreakdown": { "organisation": 4.9, "atmosphere": 4.8, "value": 5.0, "coaching": 4.5 },
+    "priceLevel": 0,
+    "tags": ["running", "free", "community", "outdoor"],
+    "features": ["outdoor", "free", "accessible"],
+    "phone": "+216 24 908 771",
+    "hours": { "all": "06:00-08:00", "closed": ["mon", "wed", "thu", "fri", "sat", "sun"] }
+  },
+  {
+    "id": "menzah-family-park",
+    "name": { "en": "El Menzah Family Park", "fr": "Parc familial El Menzah", "ar": "حديقة المنزه العائلية" },
+    "category": "kids",
+    "city": "menzah",
+    "lat": 36.8429, "lon": 10.2320,
+    "description": {
+      "en": "Green park with playgrounds, a small train and picnic tables under the pines.",
+      "fr": "Parc verdoyant avec aires de jeux, petit train et tables de pique-nique sous les pins.",
+      "ar": "حديقة خضراء بملاعب أطفال وقطار صغير وطاولات تنزه تحت الصنوبر."
+    },
+    "address": { "en": "Avenue El Menzah 6, El Menzah", "fr": "avenue El Menzah 6, El Menzah", "ar": "شارع المنزه 6، المنزه" },
+    "rating": 4.2, "reviews": 410,
+    "ratingBreakdown": { "facilities": 4.1, "cleanliness": 4.2, "atmosphere": 4.4, "value": 4.8 },
+    "priceLevel": 1,
+    "tags": ["family", "kids", "outdoor", "cheap"],
+    "features": ["outdoor", "kids-area", "cash", "parking"],
+    "hours": { "all": "09:00-19:00" }
+  }
+]

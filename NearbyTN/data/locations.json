@@ -1,0 +1,65 @@
+[
+  {
+    "key": "tunis_centre",
+    "lat": 36.7991,
+    "lon": 10.1759,
+    "name": { "en": "Tunis centre", "fr": "Tunis centre", "ar": "تونس العاصمة" },
+    "aliases": ["tunis", "tunis centre", "centre ville", "centre-ville", "medina", "la medina", " downtown", "تونس", "العاصمة", "المدينة العتيقة"]
+  },
+  {
+    "key": "la_marsa",
+    "lat": 36.8783,
+    "lon": 10.3247,
+    "name": { "en": "La Marsa", "fr": "La Marsa", "ar": "المرسى" },
+    "aliases": ["la marsa", "marsa", "المرسى", "مرسى"]
+  },
+  {
+    "key": "gammarth",
+    "lat": 36.9086,
+    "lon": 10.2943,
+    "name": { "en": "Gammarth", "fr": "Gammarth", "ar": "قمرت" },
+    "aliases": ["gammarth", "قمرت", "قمرط"]
+  },
+  {
+    "key": "sidi_bou_said",
+    "lat": 36.8703,
+    "lon": 10.3410,
+    "name": { "en": "Sidi Bou Said", "fr": "Sidi Bou Said", "ar": "سيدي بوسعيد" },
+    "aliases": ["sidi bou said", "sidi bousaid", "sidi bou", "سيدي بوسعيد", "سيدي بو سعيد"]
+  },
+  {
+    "key": "carthage",
+    "lat": 36.8562,
+    "lon": 10.3255,
+    "name": { "en": "Carthage", "fr": "Carthage", "ar": "قرطاج" },
+    "aliases": ["carthage", "قرطاج"]
+  },
+  {
+    "key": "le_lac",
+    "lat": 36.8413,
+    "lon": 10.2725,
+    "name": { "en": "Les Berges du Lac", "fr": "Les Berges du Lac", "ar": "ضفاف البحيرة" },
+    "aliases": ["lac", "le lac", "les berges du lac", "berges du lac", "lac 1", "lac 2", "البحيرة", "ضفاف البحيرة"]
+  },
+  {
+    "key": "la_soukra",
+    "lat": 36.8560,
+    "lon": 10.2470,
+    "name": { "en": "La Soukra", "fr": "La Soukra", "ar": "السكرة" },
+    "aliases": ["la soukra", "soukra", "السكرة"]
+  },
+  {
+    "key": "ariana",
+    "lat": 36.8620,
+    "lon": 10.1930,
+    "name": { "en": "Ariana", "fr": "Ariana", "ar": "أريانة" },
+    "aliases": ["ariana", "أريانة"]
+  },
+  {
+    "key": "menzah",
+    "lat": 36.8429,
+    "lon": 10.2320,
+    "name": { "en": "El Menzah", "fr": "El Menzah", "ar": "المنزه" },
+    "aliases": ["menzah", "el menzah", "المنزه"]
+  }
+]
